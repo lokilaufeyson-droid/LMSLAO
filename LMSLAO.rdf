@@ -1,0 +1,609 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.smartgreen.my/SW/Test/LMSLAO/"
+     xml:base="http://www.smartgreen.my/SW/Test/LMSLAO/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#belongTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#belongTo">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Group"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#enrol -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#enrol">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasAssessment -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasAssessment">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasSemester -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasSemester">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Semester"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#isA -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#isA">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Person"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#occursAt -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#occursAt">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Time"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#offerin -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#offerin">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Group"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#offers -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#offers">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Institution"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#performs -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#performs">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#submitAssessment -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#submitAssessment">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#targets -->
+
+    <owl:ObjectProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#targets">
+        <rdfs:domain rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+        <rdfs:range rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Resource"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A1_FM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A1_FM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A2_FM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A2_FM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A3_FM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A3_FM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A4_FM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A4_FM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A5_FM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A5_FM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A6_FM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A6_FM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activitydate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activitydate"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activityid -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activityid"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activitytime -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activitytime"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment1 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment1"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment2 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment2"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment3 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment3"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment4 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment4"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment5 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment5"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment6 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment6"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Courseid -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Courseid"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Coursemoduleid -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Coursemoduleid"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Fullname -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Fullname"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Group -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Group"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#IPaddress -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#IPaddress"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Institution -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Institution"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Semester -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Semester"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#TM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#TM"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasComponent -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasComponent"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasDescription -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasDescription"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasEventcontent -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasEventcontent"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasEventname -->
+
+    <owl:DatatypeProperty rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasEventname"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activity -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activity">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Course -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Course">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Institution"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Group -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Group">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Institution -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Institution"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Person -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Person"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Resource -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Resource">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Semester -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Semester">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Student -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Student">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Time -->
+
+    <owl:Class rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Time">
+        <rdfs:subClassOf rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A1_FM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A1_FM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A2_FM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A2_FM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A3_FM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A3_FM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A4_FM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A4_FM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A5_FM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A5_FM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#A6_FM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#A6_FM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activitydate -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activitydate">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Time"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activityid -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activityid">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Activitytime -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Activitytime">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Time"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment1">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment2">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment3">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment4">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment5">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Assessment6 -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment6"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Courseid -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Courseid">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Course"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Coursemoduleid -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Coursemoduleid">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Resource"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Fullname -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Fullname">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Group -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Group"/>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#IPaddress -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#IPaddress">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Student"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Institution -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Institution">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Institution"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#Semester -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#Semester">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Semester"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#TM -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#TM">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Assessment"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasComponent">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasDescription -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasDescription">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasEventcontent -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasEventcontent">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.smartgreen.my/SW/Test/LMSLAO#hasEventname -->
+
+    <owl:NamedIndividual rdf:about="http://www.smartgreen.my/SW/Test/LMSLAO#hasEventname">
+        <rdf:type rdf:resource="http://www.smartgreen.my/SW/Test/LMSLAO#Activity"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+
